@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Faisal my cutie</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Great+Vibes&family=Lobster&display=swap" rel="stylesheet">
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    background-color: #f6ede0;
+    /* Draped Silk Fabric Texture & Folds */
+    background-image:
+      repeating-linear-gradient(
+        118deg,
+        rgba(255, 255, 255, 0.55) 0px,
+        rgba(245, 233, 214, 0.25) 45px,
+        rgba(218, 198, 170, 0.35) 95px,
+        rgba(255, 252, 246, 0.65) 145px,
+        rgba(232, 215, 190, 0.3) 195px
+      ),
+      radial-gradient(ellipse at 25% 20%, rgba(255, 255, 255, 0.85) 0%, transparent 50%),
+      radial-gradient(ellipse at 75% 75%, rgba(255, 253, 248, 0.8) 0%, transparent 55%),
+      radial-gradient(ellipse at 60% 25%, rgba(214, 191, 160, 0.35) 0%, transparent 60%),
+      linear-gradient(135deg, #fcf8f2 0%, #efe1cc 48%, #e6d3b8 75%, #faf4eb 100%);
+    background-size: 220% 220%;
+    animation: silkDrapeFlow 18s ease-in-out infinite alternate;
+  }
+
+  body::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      110deg,
+      rgba(255, 255, 255, 0.05) 15%,
+      rgba(255, 255, 255, 0.55) 38%,
+      rgba(225, 206, 178, 0.2) 50%,
+      rgba(255, 255, 255, 0.5) 65%,
+      rgba(255, 255, 255, 0.05) 85%
+    );
+    background-size: 250% 250%;
+    animation: silkSheen 12s ease-in-out infinite alternate;
+    pointer-events: none;
+    z-index: 1;
+  }
+
+  @keyframes silkDrapeFlow {
+    0% { background-position: 0% 30%; }
+    100% { background-position: 100% 70%; }
+  }
+
+  @keyframes silkSheen {
+    0% { background-position: 0% 0%; }
+    100% { background-position: 100% 100%; }
+  }
+
+  /* Center Text Container */
+  .hero-container {
+    position: relative;
+    z-index: 10;
+    text-align: center;
+    padding: 20px;
+    animation: popOut 1.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    transform: scale(0.3);
+    opacity: 0;
+  }
+
+  @keyframes popOut {
+    0% {
+      transform: scale(0.3) translateY(30px);
+      opacity: 0;
+    }
+    70% {
+      transform: scale(1.05) translateY(-4px);
+      opacity: 1;
+    }
+    100% {
+      transform: scale(1) translateY(0);
+      opacity: 1;
+    }
+  }
+
+  .birthday-text {
+    font-family: 'Cinzel Decorative', serif;
+    font-weight: 900;
+    font-size: clamp(2.6rem, 6.5vw, 5.6rem);
+    line-height: 1.18;
+    color: #0b3b24;
+    -webkit-text-stroke: 2px #d4af37;
+    text-shadow:
+      0 0 8px rgba(212, 175, 55, 0.85),
+      0 0 20px rgba(245, 208, 97, 0.65),
+      0 0 38px rgba(212, 175, 55, 0.45),
+      0 6px 14px rgba(11, 59, 36, 0.25);
+    letter-spacing: 2px;
+    user-select: none;
+  }
+
+  .birthday-text .name-line {
+    display: block;
+    font-family: 'Great Vibes', cursive;
+    font-weight: 400;
+    font-size: clamp(3.6rem, 8.5vw, 7rem);
+    color: #08301d;
+    -webkit-text-stroke: 1.5px #e6c252;
+    margin-top: -8px;
+  }
+
+  .birthday-text .sub-line {
+    display: block;
+    font-family: 'Great Vibes', cursive;
+    font-weight: 400;
+    font-size: clamp(2.4rem, 5.5vw, 4.4rem);
+    color: #0b3b24;
+    -webkit-text-stroke: 1px #e6c252;
+    margin-top: -6px;
+    letter-spacing: 1px;
+  }
+
+  /* Bold Red "Mwah" + Realistic Kiss Print */
+  .mwah-line {
+    margin-top: 12px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    opacity: 0;
+    transform: scale(0.4) rotate(-8deg);
+    animation: kissPop 1.2s cubic-bezier(0.22, 1, 0.36, 1) 1.1s forwards;
+    user-select: none;
+  }
+
+  .mwah-text {
+    font-family: 'Lobster', cursive;
+    font-weight: 400;
+    font-size: clamp(2.4rem, 5.2vw, 3.8rem);
+    color: #b3001b;
+    -webkit-text-stroke: 1.2px #e6c252;
+    text-shadow:
+      0 0 10px rgba(212, 175, 55, 0.75),
+      0 0 22px rgba(179, 0, 27, 0.35),
+      0 4px 10px rgba(80, 0, 12, 0.25);
+    letter-spacing: 1.5px;
+  }
+
+  /* Authentic Apple / iOS 16.4 Kiss Mark Image */
+  .kiss-emoji {
+    width: clamp(46px, 5.8vw, 64px);
+    height: clamp(46px, 5.8vw, 64px);
+    object-fit: contain;
+    filter: drop-shadow(0 4px 10px rgba(139, 0, 0, 0.3))
+            drop-shadow(0 0 8px rgba(212, 175, 55, 0.5));
+    transform: rotate(-8deg);
+    animation: kissPulse 2.8s ease-in-out 2.3s infinite alternate;
+  }
+
+  @keyframes kissPop {
+    0% {
+      opacity: 0;
+      transform: scale(0.3) rotate(-14deg);
+    }
+    70% {
+      opacity: 1;
+      transform: scale(1.12) rotate(3deg);
+    }
+    100% {
+      opacity: 1;
+      transform: scale(1) rotate(0deg);
+    }
+  }
+
+  @keyframes kissPulse {
+    0% { transform: rotate(-8deg) scale(1); }
+    100% { transform: rotate(-2deg) scale(1.08); }
+  }
+
+  /* Particle Layer (Hearts & Sparkles around text) */
+  .particles-layer {
+    position: absolute;
+    inset: -60px;
+    pointer-events: none;
+    z-index: 12;
+  }
+
+  .mini-heart {
+    position: absolute;
+    color: #8b0000;
+    font-size: 16px;
+    opacity: 0;
+    filter: drop-shadow(0 0 6px rgba(212, 175, 55, 0.6));
+    animation: floatHeart var(--dur) ease-in-out infinite;
+    animation-delay: var(--delay);
+  }
+
+  @keyframes floatHeart {
+    0% {
+      transform: translateY(15px) scale(0.4) rotate(-10deg);
+      opacity: 0;
+    }
+    30% {
+      opacity: 0.9;
+    }
+    70% {
+      opacity: 0.8;
+    }
+    100% {
+      transform: translateY(-45px) scale(1.1) rotate(15deg);
+      opacity: 0;
+    }
+  }
+
+  .mini-sparkle {
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    background: radial-gradient(circle, #fffbe6 0%, #f5d061 50%, transparent 75%);
+    clip-path: polygon(
+      50% 0%, 61% 39%, 100% 50%, 61% 61%,
+      50% 100%, 39% 61%, 0% 50%, 39% 39%
+    );
+    opacity: 0;
+    animation: twinkle var(--dur) ease-in-out infinite;
+    animation-delay: var(--delay);
+  }
+
+  @keyframes twinkle {
+    0%, 100% {
+      transform: scale(0.2) rotate(0deg);
+      opacity: 0;
+    }
+    50% {
+      transform: scale(1.4) rotate(45deg);
+      opacity: 1;
+      filter: drop-shadow(0 0 6px #ffd700);
+    }
+  }
+
+  /* Slow-Motion Dark Red Translucent Balloons */
+  .balloons-layer {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 5;
+    overflow: hidden;
+  }
+
+  .balloon {
+    position: absolute;
+    bottom: -180px;
+    width: var(--size);
+    height: calc(var(--size) * 1.22);
+    border-radius: 50% 50% 50% 50% / 45% 45% 55% 55%;
+    background: radial-gradient(
+      circle at 32% 28%,
+      rgba(255, 255, 255, 0.28) 0%,
+      rgba(139, 0, 0, 0.24) 36%,
+      rgba(139, 0, 0, 0.48) 76%,
+      rgba(105, 0, 0, 0.68) 100%
+    );
+    border: 1px solid rgba(139, 0, 0, 0.45);
+    box-shadow:
+      inset -8px -12px 22px rgba(90, 0, 0, 0.5),
+      inset 10px 12px 20px rgba(255, 255, 255, 0.55),
+      0 12px 24px rgba(139, 0, 0, 0.14);
+    animation: flySlowMotion var(--speed) linear infinite;
+    animation-delay: var(--delay);
+  }
+
+  .balloon::before {
+    content: "";
+    position: absolute;
+    top: 14%;
+    left: 20%;
+    width: 24%;
+    height: 36%;
+    border-radius: 50%;
+    background: linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.85) 0%,
+      rgba(255, 255, 255, 0.08) 100%
+    );
+    transform: rotate(-28deg);
+  }
+
+  .balloon::after {
+    content: "";
+    position: absolute;
+    bottom: -7px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 12px;
+    height: 9px;
+    background: rgba(139, 0, 0, 0.68);
+    clip-path: polygon(20% 0%, 80% 0%, 100% 100%, 0% 100%);
+  }
+
+  .string {
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    width: 1.5px;
+    height: 95px;
+    background: linear-gradient(to bottom, rgba(184, 146, 58, 0.65), transparent);
+    transform-origin: top center;
+    animation: stringSway 4s ease-in-out infinite alternate;
+  }
+
+  @keyframes stringSway {
+    0% { transform: translateX(-50%) rotate(-4deg); }
+    100% { transform: translateX(-50%) rotate(4deg); }
+  }
+
+  @keyframes flySlowMotion {
+    0% {
+      transform: translateY(0) translateX(0) rotate(-3deg);
+      opacity: 0;
+    }
+    10% {
+      opacity: 0.92;
+    }
+    50% {
+      transform: translateY(-65vh) translateX(var(--sway)) rotate(3deg);
+    }
+    90% {
+      opacity: 0.92;
+    }
+    100% {
+      transform: translateY(-135vh) translateX(calc(var(--sway) * -0.5)) rotate(-2deg);
+      opacity: 0;
+    }
+  }
+</style>
+</head>
+<body>
+
+  <!-- Slow-motion Dark Red Balloons -->
+  <div class="balloons-layer" id="balloons"></div>
+
+  <!-- Main Birthday Greeting -->
+  <div class="hero-container">
+    <div class="particles-layer" id="particles"></div>
+    <h1 class="birthday-text">
+      Happy Birthday
+      <span class="name-line">Faisal</span>
+      <span class="sub-line">my cutie</span>
+    </h1>
+
+    <!-- Thick Red "Mwah" + Apple / iOS Lipstick Kiss Mark -->
+    <div class="mwah-line">
+      <span class="mwah-text">Mwah</span>
+      <img
+        class="kiss-emoji"
+        src="https://cdn.jsdelivr.net/npm/emoji-datasource-apple@15.1.2/img/apple/64/1f48b.png"
+        alt="💋"
+      />
+    </div>
+  </div>
+
+<script>
+  const balloonsContainer = document.getElementById('balloons');
+  const particlesContainer = document.getElementById('particles');
+
+  const balloonCount = 14;
+  for (let i = 0; i < balloonCount; i++) {
+    const balloon = document.createElement('div');
+    balloon.className = 'balloon';
+    
+    const size = Math.floor(Math.random() * 45) + 65;
+    const left = Math.random() * 94;
+    const speed = (Math.random() * 12 + 22).toFixed(1);
+    const delay = -(Math.random() * 25).toFixed(1);
+    const sway = (Math.random() * 50 - 25).toFixed(0) + 'px';
+
+    balloon.style.setProperty('--size', `${size}px`);
+    balloon.style.left = `${left}%`;
+    balloon.style.setProperty('--speed', `${speed}s`);
+    balloon.style.setProperty('--delay', `${delay}s`);
+    balloon.style.setProperty('--sway', sway);
+
+    const string = document.createElement('div');
+    string.className = 'string';
+    balloon.appendChild(string);
+
+    balloonsContainer.appendChild(balloon);
+  }
+
+  const heartCount = 18;
+  for (let i = 0; i < heartCount; i++) {
+    const heart = document.createElement('div');
+    heart.className = 'mini-heart';
+    heart.innerHTML = '♥';
+
+    heart.style.left = `${Math.random() * 100}%`;
+    heart.style.top = `${Math.random() * 100}%`;
+    heart.style.fontSize = `${Math.random() * 10 + 12}px`;
+    heart.style.setProperty('--dur', `${(Math.random() * 3 + 3).toFixed(1)}s`);
+    heart.style.setProperty('--delay', `${(Math.random() * 4).toFixed(1)}s`);
+
+    particlesContainer.appendChild(heart);
+  }
+
+  const sparkleCount = 28;
+  for (let i = 0; i < sparkleCount; i++) {
+    const sparkle = document.createElement('div');
+    sparkle.className = 'mini-sparkle';
+
+    const size = Math.random() * 8 + 6;
+    sparkle.style.width = `${size}px`;
+    sparkle.style.height = `${size}px`;
+    sparkle.style.left = `${Math.random() * 100}%`;
+    sparkle.style.top = `${Math.random() * 100}%`;
+    sparkle.style.setProperty('--dur', `${(Math.random() * 2.5 + 2).toFixed(1)}s`);
+    sparkle.style.setProperty('--delay', `${(Math.random() * 3.5).toFixed(1)}s`);
+
+    particlesContainer.appendChild(sparkle);
+  }
+</script>
+
+</body>
+</html>
